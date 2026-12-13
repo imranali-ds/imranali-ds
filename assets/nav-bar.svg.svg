@@ -1,0 +1,19 @@
+<svg width="900" height="64" viewBox="0 0 900 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="4" y="6" width="284" height="52" rx="12" fill="#1F1B0D" stroke="#F1C40F" stroke-width="1.5" />
+  <circle cx="28" cy="32" r="5" fill="#F1C40F">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="154" y="30" fill="#F1C40F" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle">⚡ Interactive Data Studio</text>
+  <text x="154" y="47" fill="#D4AC0D" font-family="monospace" font-size="11" text-anchor="middle">Launch Live Portfolio App →</text>
+
+  
+  <rect x="308" y="6" width="284" height="52" rx="12" fill="#0B1F3A" stroke="#2E86DE" stroke-width="1.5" />
+  <text x="450" y="30" fill="#64B5F6" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle">💼 LinkedIn Profile</text>
+  <text x="450" y="47" fill="#8BA6C1" font-family="monospace" font-size="11" text-anchor="middle">Connect with Imran Ali Sahito →</text>
+
+  
+  <rect x="612" y="6" width="284" height="52" rx="12" fill="#0B2620" stroke="#27C93F" stroke-width="1.5" />
+  <text x="754" y="30" fill="#5CE675" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle">💻 GitHub Repositories</text>
+  <text x="754" y="47" fill="#82E0AA" font-family="monospace" font-size="11" text-anchor="middle">Explore All Source Code →</text>
+</svg>

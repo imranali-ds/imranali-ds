@@ -1,0 +1,170 @@
+<svg width="900" height="420" viewBox="0 0 900 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06101E" />
+      <stop offset="50%" stop-color="#0A1D36" />
+      <stop offset="100%" stop-color="#06101E" />
+    </linearGradient>
+    <linearGradient id="blueGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2E86DE" />
+      <stop offset="100%" stop-color="#00D2FF" />
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1C40F" />
+      <stop offset="100%" stop-color="#FF8C00" />
+    </linearGradient>
+    <linearGradient id="greenGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27C93F" />
+      <stop offset="100%" stop-color="#00F5A0" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="2" y="2" width="896" height="416" rx="18" fill="url(#bgGrad)" stroke="#2E86DE" stroke-width="1.8" />
+
+  
+  <path d="M2 18C2 9.16344 9.16344 2 18 2H882C890.837 2 898 9.16344 898 18V44H2V18Z" fill="#0D2544" />
+  <circle cx="24" cy="23" r="5.5" fill="#FF5F56" />
+  <circle cx="44" cy="23" r="5.5" fill="#FFBD2E" />
+  <circle cx="64" cy="23" r="5.5" fill="#27C93F" />
+  <text x="90" y="28" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="bold">ANIMATED_CAPABILITY_ENGINE.SVG // INTERACTIVE VISUAL STACK</text>
+  <text x="875" y="28" fill="#F1C40F" font-family="monospace" font-size="13" font-weight="bold" text-anchor="end">GPU: ONLINE</text>
+
+  
+  <g transform="translate(24, 66)">
+    <rect width="270" height="328" rx="14" fill="#08172B" stroke="#2E86DE" stroke-width="1.5" />
+
+    
+    <g transform="translate(135, 76)">
+      
+      <circle cx="0" cy="0" r="16" fill="url(#blueGlow)">
+        <animate attributeName="r" values="14;18;14" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      
+      <ellipse cx="0" cy="0" rx="46" ry="18" stroke="#00D2FF" stroke-width="2.2" fill="none">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="7s" repeatCount="indefinite" />
+      </ellipse>
+      
+      <ellipse cx="0" cy="0" rx="46" ry="18" stroke="#2E86DE" stroke-width="2.2" fill="none" transform="rotate(60)">
+        <animateTransform attributeName="transform" type="rotate" from="60 0 0" to="420 0 0" dur="9s" repeatCount="indefinite" />
+      </ellipse>
+      
+      <ellipse cx="0" cy="0" rx="46" ry="18" stroke="#F1C40F" stroke-width="1.8" fill="none" transform="rotate(120)">
+        <animateTransform attributeName="transform" type="rotate" from="120 0 0" to="-240 0 0" dur="8s" repeatCount="indefinite" />
+      </ellipse>
+    </g>
+
+    <text x="135" y="152" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle">DATA ANALYSIS</text>
+    <text x="135" y="172" fill="#64B5F6" font-family="monospace" font-size="12" text-anchor="middle">WRANGLING &amp; PIPELINES</text>
+
+    
+    <rect x="20" y="190" width="110" height="34" rx="8" fill="#102C52" stroke="#00D2FF" stroke-width="1" />
+    <text x="75" y="212" fill="#FFFFFF" font-family="monospace" font-size="13.5" font-weight="bold" text-anchor="middle">Python 3</text>
+
+    <rect x="140" y="190" width="110" height="34" rx="8" fill="#102C52" stroke="#00D2FF" stroke-width="1" />
+    <text x="195" y="212" fill="#FFFFFF" font-family="monospace" font-size="13.5" font-weight="bold" text-anchor="middle">Pandas</text>
+
+    <rect x="20" y="234" width="110" height="34" rx="8" fill="#102C52" stroke="#2E86DE" stroke-width="1" />
+    <text x="75" y="256" fill="#FFFFFF" font-family="monospace" font-size="13.5" font-weight="bold" text-anchor="middle">NumPy</text>
+
+    <rect x="140" y="234" width="110" height="34" rx="8" fill="#102C52" stroke="#2E86DE" stroke-width="1" />
+    <text x="195" y="256" fill="#FFFFFF" font-family="monospace" font-size="13.5" font-weight="bold" text-anchor="middle">EDA</text>
+
+    <rect x="20" y="278" width="230" height="34" rx="8" fill="#0D223E" stroke="#1E3A5F" stroke-width="1" />
+    <text x="135" y="300" fill="#8CC8FF" font-family="monospace" font-size="12.5" font-weight="bold" text-anchor="middle">Missing-Value Imputation</text>
+  </g>
+
+  
+  <g transform="translate(315, 66)">
+    <rect width="270" height="328" rx="14" fill="#08172B" stroke="#F1C40F" stroke-width="1.5" />
+
+    
+    <g transform="translate(135, 76)">
+      
+      <circle cx="0" cy="0" r="22" stroke="#F1C40F" stroke-width="2" fill="none">
+        <animate attributeName="r" values="18;48;18" dur="3s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.9;0;0.9" dur="3s" repeatCount="indefinite" />
+      </circle>
+      
+      <line x1="-34" y1="-22" x2="0" y2="0" stroke="#F1C40F" stroke-width="2" />
+      <line x1="-34" y1="22" x2="0" y2="0" stroke="#F1C40F" stroke-width="2" />
+      <line x1="34" y1="-22" x2="0" y2="0" stroke="#FF8C00" stroke-width="2" />
+      <line x1="34" y1="22" x2="0" y2="0" stroke="#FF8C00" stroke-width="2" />
+      <line x1="-34" y1="-22" x2="-34" y2="22" stroke="#2E86DE" stroke-width="1.5" />
+      <line x1="34" y1="-22" x2="34" y2="22" stroke="#2E86DE" stroke-width="1.5" />
+      
+      <circle cx="-34" cy="-22" r="7" fill="#2E86DE" stroke="#FFFFFF" stroke-width="1.5" />
+      <circle cx="-34" cy="22" r="7" fill="#2E86DE" stroke="#FFFFFF" stroke-width="1.5" />
+      <circle cx="34" cy="-22" r="7" fill="#FF8C00" stroke="#FFFFFF" stroke-width="1.5" />
+      <circle cx="34" cy="22" r="7" fill="#FF8C00" stroke="#FFFFFF" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="13" fill="url(#goldGlow)">
+        <animate attributeName="r" values="11;15;11" dur="1.5s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <text x="135" y="152" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle">MACHINE LEARNING</text>
+    <text x="135" y="172" fill="#F1C40F" font-family="monospace" font-size="12" text-anchor="middle">PREDICTIVE MODELING</text>
+
+    
+    <rect x="20" y="190" width="230" height="34" rx="8" fill="#2B230E" stroke="#F1C40F" stroke-width="1.2" />
+    <text x="135" y="212" fill="#F1C40F" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">scikit-learn</text>
+
+    <rect x="20" y="234" width="110" height="34" rx="8" fill="#102C52" stroke="#F1C40F" stroke-width="0.9" />
+    <text x="75" y="256" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">Classify</text>
+
+    <rect x="140" y="234" width="110" height="34" rx="8" fill="#102C52" stroke="#F1C40F" stroke-width="0.9" />
+    <text x="195" y="256" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">Cluster</text>
+
+    <rect x="20" y="278" width="230" height="34" rx="8" fill="#0D223E" stroke="#1E3A5F" stroke-width="1" />
+    <text x="135" y="300" fill="#FFE082" font-family="monospace" font-size="12.5" font-weight="bold" text-anchor="middle">K-Fold CV &amp; Model Eval</text>
+  </g>
+
+  
+  <g transform="translate(606, 66)">
+    <rect width="270" height="328" rx="14" fill="#08172B" stroke="#27C93F" stroke-width="1.5" />
+
+    
+    <g transform="translate(85, 42)">
+      <rect x="0" y="68" width="100" height="3" rx="1.5" fill="#27C93F" />
+      
+      <rect x="8" y="34" width="14" height="34" rx="3" fill="#2E86DE">
+        <animate attributeName="height" values="20;48;20" dur="1.8s" repeatCount="indefinite" />
+        <animate attributeName="y" values="48;20;48" dur="1.8s" repeatCount="indefinite" />
+      </rect>
+      
+      <rect x="30" y="14" width="14" height="54" rx="3" fill="#00F5A0">
+        <animate attributeName="height" values="54;26;54" dur="2.1s" repeatCount="indefinite" />
+        <animate attributeName="y" values="14;42;14" dur="2.1s" repeatCount="indefinite" />
+      </rect>
+      
+      <rect x="52" y="24" width="14" height="44" rx="3" fill="#F1C40F">
+        <animate attributeName="height" values="28;58;28" dur="1.6s" repeatCount="indefinite" />
+        <animate attributeName="y" values="40;10;40" dur="1.6s" repeatCount="indefinite" />
+      </rect>
+      
+      <rect x="74" y="10" width="14" height="58" rx="3" fill="#27C93F">
+        <animate attributeName="height" values="58;32;58" dur="2.3s" repeatCount="indefinite" />
+        <animate attributeName="y" values="10;36;10" dur="2.3s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <text x="135" y="152" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle">VIZ &amp; DATA APPS</text>
+    <text x="135" y="172" fill="#00F5A0" font-family="monospace" font-size="12" text-anchor="middle">INTERACTIVE STORYTELLING</text>
+
+    
+    <rect x="20" y="190" width="110" height="34" rx="8" fill="#0D2E22" stroke="#00F5A0" stroke-width="1" />
+    <text x="75" y="212" fill="#00F5A0" font-family="monospace" font-size="13.5" font-weight="bold" text-anchor="middle">Power BI</text>
+
+    <rect x="140" y="190" width="110" height="34" rx="8" fill="#0D2E22" stroke="#00F5A0" stroke-width="1" />
+    <text x="195" y="212" fill="#00F5A0" font-family="monospace" font-size="13.5" font-weight="bold" text-anchor="middle">Streamlit</text>
+
+    <rect x="20" y="234" width="110" height="34" rx="8" fill="#102C52" stroke="#27C93F" stroke-width="0.9" />
+    <text x="75" y="256" fill="#FFFFFF" font-family="monospace" font-size="13.5" font-weight="bold" text-anchor="middle">Jupyter</text>
+
+    <rect x="140" y="234" width="110" height="34" rx="8" fill="#102C52" stroke="#27C93F" stroke-width="0.9" />
+    <text x="195" y="256" fill="#FFFFFF" font-family="monospace" font-size="13.5" font-weight="bold" text-anchor="middle">Seaborn</text>
+
+    <rect x="20" y="278" width="230" height="34" rx="8" fill="#0D223E" stroke="#1E3A5F" stroke-width="1" />
+    <text x="135" y="300" fill="#80FFEA" font-family="monospace" font-size="12.5" font-weight="bold" text-anchor="middle">Matplotlib &amp; Design Systems</text>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 <!-- SELF-HOSTED ANIMATED TERMINAL WELCOME SCREEN -->
 <div align="center">
-  <img src="./assets/hero-terminal.svg" width="100%" alt="Imran Ali Interactive Terminal Banner" />
+  <img src="./assetshero-terminal.svg.svg" width="100%" alt="Imran Ali Interactive Terminal Banner" />
 </div>
 
 <!-- LIVE TYPING COMMAND LINE -->

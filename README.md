@@ -5,7 +5,7 @@
 
 <br/>
 
-<!-- BOLD NAVIGATION TABLE (REPLACES TINY KBD BUTTONS) -->
+<!-- BOLD NAVIGATION CARDS -->
 <table width="100%">
   <tr>
     <td align="center" width="33%">
